@@ -42,3 +42,9 @@ if you scam us as organization
 - we seek momentary force of send you into
   psychiatric care unit if you disturbances our dignity
   
+
+
+<img width="1024" height="559" alt="image_f95f0d80-008b-4330-85dd-15da6ca50280" src="https://github.com/user-attachments/assets/0e439b21-4a68-409f-b87d-1bf8a5ce1527" />
+
+
+
