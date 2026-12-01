@@ -31,3 +31,10 @@ We dont need any sellers
 We dont recommend anyone . 
 
 Protection is what we seeking
+
+
+
+------
+
+we will fight for get you into mental health facilities 
+if you scam us as organization 
