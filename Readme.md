@@ -38,3 +38,7 @@ Protection is what we seeking
 
 we will fight for get you into mental health facilities 
 if you scam us as organization 
+
+- we seek momentary force of send you into
+  psychiatric care unit if you disturbances our dignity
+  
