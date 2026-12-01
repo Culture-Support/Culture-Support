@@ -48,3 +48,10 @@ if you scam us as organization
 
 
 
+----------
+
+Doctor will check your mind 27 years forward in time 
+
+<img width="1024" height="559" alt="image_e3f8592f-938a-4f5a-8f55-1492099f88ec" src="https://github.com/user-attachments/assets/c78c53f8-d4c7-44b5-9578-64e2806a91cd" />
+
+
