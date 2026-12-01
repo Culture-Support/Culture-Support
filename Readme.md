@@ -18,3 +18,16 @@
 <img width="1024" height="576" alt="image" src="https://github.com/user-attachments/assets/73acdb50-a83b-46ef-8b7a-92587c8e473f" />
 
 <img width="1024" height="576" alt="image" src="https://github.com/user-attachments/assets/b57900dc-07cb-420b-911e-3b6e5b6d354d" />
+
+
+
+-------
+--------
+
+Sellers are not wanted , this is.. a project private intern
+
+We dont need any sellers
+
+We dont recommend anyone . 
+
+Protection is what we seeking
