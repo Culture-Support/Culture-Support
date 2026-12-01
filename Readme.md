@@ -24,15 +24,22 @@
 -------
 --------
 
-Sellers are not wanted , this is.. a project private intern
 
-We dont need any sellers
-
-We dont recommend anyone . 
-
-Protection is what we seeking
+# Project Mental Health 
 
 
+
+- Sellers are not wanted
+-  this is not something we selling
+
+## We dont need any sellers
+
+## We dont recommend anyone . 
+
+- Protection is what we seeking
+- Never Sell our Support
+- Never Ever Work for Us
+- We dont Allow Sellling
 
 ------
 
