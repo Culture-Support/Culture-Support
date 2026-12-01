@@ -39,7 +39,19 @@
 - Protection is what we seeking
 - Never Sell our Support
 - Never Ever Work for Us
-- We dont Allow Sellling
+- We dont Allow Sellling Support
+- We Never Contact You To Sell Support
+
+  ---
+  ------
+  -------
+
+  This is why you end up in psychiatric unit
+
+  - you become discovered as criminal
+  - you become discussion talked as criminal
+  - you become to danger for your self
+  - you become lose respect 
 
 ------
 
