@@ -60,4 +60,9 @@ action try harming or do evil things
     ----
 
     this person like to develop from madness and psychological
-    mine 
+    crafting mindset ubnlogic technologies
+
+
+    - thanks to artificial intelligence for think worst
+      case scenario and help us build mental disorder tech
+      and mental health bad ass apps
