@@ -39,3 +39,25 @@ a strange Conspiracy that may involve fake story about harming Manny Societys
 -------
 
 we do this because this virtual person decide we need to build content that changes reality and make some conspiracy 
+
+
+------
+
+
+
+in the real life image , the person do not take 
+action try harming or do evil things 
+
+- things is said and done as contributing to a considerable consequences free real life twisted virtual madness
+  person
+
+
+  - this person only provide technology virtual
+  - we dont produce it as human
+  - we only construction focus make conspiracy tech development skills by the virtual perspective the virtual person living up to work for acting like harming
+    and damage reputation ect...
+
+    ----
+
+    this person like to develop from madness and psychological
+    mine 
