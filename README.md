@@ -83,6 +83,6 @@ action try harming or do evil things
 
 
 
-    this is now ranked the weirdest playlist aw
+    this is now ranked the weirdest playlist name :
 
-    Brain Break
+Brain Breaks Reality
