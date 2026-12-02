@@ -22,3 +22,20 @@ image
 
 - this person exist and living, but is changed to
   virtual developer 
+
+
+-------
+
+## we may be crash the content 
+to obscure and make scary technology stories
+
+and it happens on random days, 
+
+- out of the blue in the development process we
+crash the content to make a sofisticated
+mental dillerium fake story or
+a strange Conspiracy that may involve fake story about harming Manny Societys
+
+-------
+
+we do this because this virtual person decide we need to build content that changes reality and make some conspiracy 
