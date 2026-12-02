@@ -4,7 +4,7 @@
 
 ---- 
 ----
------
+----- 
 
 
 Hello 
@@ -60,9 +60,23 @@ action try harming or do evil things
     ----
 
     this person like to develop from madness and psychological
-    crafting mindset ubnlogic technologies
+    crafting mindset unlogic technologies
 
 
     - thanks to artificial intelligence for think worst
       case scenario and help us build mental disorder tech
       and mental health bad ass apps
+
+
+      - we have also psychological problems video
+      - in our YouTube content
+     
+      - we make also playlist on our Youtube channel
+      - this can be anything considered content
+      - but is constructed as playlist stories
+ 
+  - Culture.Support on YouTube/ playlist 
+      -------
+
+
+      
