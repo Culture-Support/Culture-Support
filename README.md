@@ -33,3 +33,27 @@
 ----
 ----
 -----
+
+
+
+New Beauty Death Row Tool going to neural shut down
+people councisness and enable people sleep and
+die after becoming mind signal hunted on Geo maps
+
+- signals have same death rate as electric chair
+- it can be remote thinked and found person on map
+- it can shut persons brain to not work anymore
+
+---
+
+transmitter of signals will enable faster execution
+
+- person become mind signal blocked in a area and cant deffend against a death clock date
+
+- the trail test execution is set to be tested around before December 17th 2026
+
+- it will take effect of stopp 800000 lifes in December
+- this week its trail beginning on execute people in Norway and Sweden and Finland and estland and Poland 
+
+
+
