@@ -10,4 +10,15 @@
 Hello 
 
 - we make good apps
-- we plan to make cosy Christmas appa
+- we plan to make cosy Christmas apps
+
+- - -
+
+
+we are only this way of making as virtual person on
+image 
+
+- we act only here as virtual person
+
+- this person exist and living, but is changed to
+  virtual developer 
