@@ -14,10 +14,11 @@ Java ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=o
 
 PhP ![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
 
-NOde.js ![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+Node.js ![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
 
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Falcon](https://img.shields.io/badge/Falcon-F0AD4E?style=for-the-badge&logo=falcon&logoColor=white)
+React ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+
+Falcon  ![Falcon](https://img.shields.io/badge/Falcon-F0AD4E?style=for-the-badge&logo=falcon&logoColor=white)
 
 
 
