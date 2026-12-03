@@ -15,6 +15,7 @@ Databases : NoSQl , MSQL
 - ObjectBox (Core SDKs are open-source)
 - WatermelonDB
 - SQLite
+- PowerSync (Client SDKs are open-source)
 
 Understanding : This Languages 
 
