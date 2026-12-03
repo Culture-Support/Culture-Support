@@ -21,7 +21,10 @@ React ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&log
 Falcon  ![Falcon](https://img.shields.io/badge/Falcon-F0AD4E?style=for-the-badge&logo=falcon&logoColor=white)
 
 
-
+![Python](https://img.shields.io/badge/Python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![Rust](https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white)
 
 
 Databases : NoSQl , MSQL 
