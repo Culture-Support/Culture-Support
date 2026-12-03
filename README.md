@@ -37,9 +37,13 @@ Understanding : This Languages
 
 -----------------
 
+### AI, Machine Learning & Deep RL
+![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
+![Deep Learning](https://img.shields.io/badge/Deep%20Learning-8A2BE2?style=for-the-badge&logo=pytorch&logoColor=white)
+![Deep RL](https://img.shields.io/badge/Deep%20RL-008080?style=for-the-badge&logo=openai&logoColor=white)
 
 
-
+---------------------
 
 
 <img width="1024" height="1024" alt="image" src="https://github.com/user-attachments/assets/47767f44-1a00-4bbb-bf02-aabe2ec1b945" />
