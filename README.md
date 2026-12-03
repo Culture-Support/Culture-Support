@@ -147,5 +147,29 @@
 ![MetaGPT](https://img.shields.io/badge/MetaGPT-2563EB?style=for-the-badge&logo=codeforces&logoColor=white)
 ![MCP](https://img.shields.io/badge/Model%20Context%20Protocol-D97757?style=for-the-badge&logo=anthropic&logoColor=white)
 
+--------------------------
 
+------------------------
+
+------------------------------
+---------------------------
+---------------------------
+
+
+This is only the 2 nd most dangerous work in world 
+
+- its reached close to top dangerous when ai become involved
+- ai is the most dangerous work in world
+- and second dangerous is working with it and develop it
+
+
+- You dont get break from Ai , and Your Curiousity Can set you into a end to early of the start
+- Be carefull and dont puzzle with this as amateur
+
+- ---------------
+
+- you dont become good by read some proffesor books or videos of proffesors tells about it
+- you entering a area you risk your life working with it
+- its a reason its dangerous work and most dangerous existing
+- people on workplaces have shut down and stopped due to the big risk and danger
 
