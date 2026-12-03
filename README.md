@@ -8,6 +8,8 @@ Developer : Ole
 
 Libraries : 
 
+-----------
+
  ![Go](https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white)
 
  ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
@@ -26,17 +28,20 @@ Libraries :
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
 ![Rust](https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white)
 
+-------------------------------
 
-Databases : NoSQl , MSQL 
+### Databases & Local-First Sync (10 Badges)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![NoSQL](https://img.shields.io/badge/NoSQL-4EA94B?style=for-the-badge&logo=databricks&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
+![RxDB](https://img.shields.io/badge/RxDB-E6007A?style=for-the-badge&logo=reactivex&logoColor=white)
+![Couchbase Lite](https://img.shields.io/badge/Couchbase%20Lite-EA2328?style=for-the-badge&logo=couchbase&logoColor=white)
+![ObjectBox](https://img.shields.io/badge/ObjectBox-00A8E8?style=for-the-badge&logo=dropbox&logoColor=white)
+![WatermelonDB](https://img.shields.io/badge/WatermelonDB-2ECC71?style=for-the-badge&logo=react&logoColor=white)
+![PowerSync](https://img.shields.io/badge/PowerSync-5B46F6?style=for-the-badge&logo=electrique&logoColor=white)
 
-- RxDB (Reactive Database)
-- Couchbase Lite
-- ObjectBox (Core SDKs are open-source)
-- WatermelonDB
-- SQLite
-- PowerSync (Client SDKs are open-source)
-
-Understanding : This Languages 
 
 -----------------
 
