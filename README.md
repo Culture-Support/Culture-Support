@@ -129,5 +129,23 @@
 
 ----------------------------
 
+### AI Agents & Agentic Frameworks (16 Badges)
+![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
+![LangGraph](https://img.shields.io/badge/LangGraph-121212?style=for-the-badge&logo=langchain&logoColor=00E676)
+![CrewAI](https://img.shields.io/badge/CrewAI-FF5722?style=for-the-badge&logo=probot&logoColor=white)
+![AutoGen](https://img.shields.io/badge/AutoGen-0078D4?style=for-the-badge&logo=microsoft&logoColor=white)
+![LlamaIndex](https://img.shields.io/badge/LlamaIndex-7E57C2?style=for-the-badge&logo=meta&logoColor=white)
+![Semantic Kernel](https://img.shields.io/badge/Semantic%20Kernel-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
+![OpenAI Swarm](https://img.shields.io/badge/OpenAI%20Swarm-412991?style=for-the-badge&logo=openai&logoColor=white)
+![Google ADK](https://img.shields.io/badge/Google%20ADK-4285F4?style=for-the-badge&logo=googlegemini&logoColor=white)
+![PydanticAI](https://img.shields.io/badge/PydanticAI-E92063?style=for-the-badge&logo=pydantic&logoColor=white)
+![Smolagents](https://img.shields.io/badge/Smolagents-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)
+![Haystack](https://img.shields.io/badge/Haystack-009688?style=for-the-badge&logo=deepsource&logoColor=white)
+![Phidata / Agno](https://img.shields.io/badge/Agno%20(Phidata)-FF4B4B?style=for-the-badge&logo=fastapi&logoColor=white)
+![AutoGPT](https://img.shields.io/badge/AutoGPT-1E293B?style=for-the-badge&logo=robotframework&logoColor=38BDF8)
+![BabyAGI](https://img.shields.io/badge/BabyAGI-0EA5E9?style=for-the-badge&logo=probot&logoColor=white)
+![MetaGPT](https://img.shields.io/badge/MetaGPT-2563EB?style=for-the-badge&logo=codeforces&logoColor=white)
+![MCP](https://img.shields.io/badge/Model%20Context%20Protocol-D97757?style=for-the-badge&logo=anthropic&logoColor=white)
+
 
 
