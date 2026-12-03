@@ -8,6 +8,9 @@ Developer : Ole
 
 Libraries :  Go , Java , PhP , NOde.js , Rust . 
 
+Databases : NoSQl , MSQL 
+
+Understanding : This Languages 
 
 -----------------
 
