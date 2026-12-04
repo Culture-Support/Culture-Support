@@ -3,3 +3,15 @@
 -- -->  WE HAVE CLosed Facebook
 
 -- -->    We Could Not Sign in 
+
+
+
+
+<img width="1365" height="768" alt="image" src="https://github.com/user-attachments/assets/9d9570fe-bee9-4667-aaf6-ca845293f1f7" />
+
+
+
+
+-- -->  WE HAVE CLosed Reddit
+
+-- -->    We Could Not Burn it Down on Web
