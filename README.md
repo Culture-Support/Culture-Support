@@ -12,4 +12,7 @@
 
 # December Movement Updates 
 
-We Moving into Google Cloud
+
+- We Buildding Our Instance and Upgrades Our Infastructure
+
+
