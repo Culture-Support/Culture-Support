@@ -5,3 +5,11 @@
 
 
 # Friday we builded this enormous profile
+
+
+----------------
+
+
+# December Movement Updates 
+
+We Moving into Google Cloud
